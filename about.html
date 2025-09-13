@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us - A-Z Store</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #f39c12, #d35400);
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+    .about-container {
+      background: #fff;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+      max-width: 800px;
+      line-height: 1.7;
+      animation: fadeIn 1s ease-in-out;
+    }
+    .about-container h2 {
+      text-align: center;
+      color: #e67e22;
+      margin-bottom: 20px;
+      font-size: 28px;
+    }
+    .about-container p {
+      font-size: 16px;
+      margin: 15px 0;
+    }
+    .highlight {
+      font-weight: bold;
+      color: #e67e22;
+    }
+    .back-btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 25px;
+      background: #e67e22;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background 0.3s ease;
+    }
+    .back-btn:hover {
+      background: #ca6416;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <div class="about-container">
+    <h2>About A-Z Store</h2>
+    <p>Welcome to <span class="highlight">A-Z Store</span> — your one-stop online shopping destination.  
+    Our mission is to make shopping simple, secure, and enjoyable by offering a wide range of products from electronics and fashion to daily essentials.</p>
+
+    <p>We are passionate about delivering the best customer experience by combining technology with convenience.  
+    This application is built using <span class="highlight">HTML, JSP, and MySQL</span> to provide a fast and dynamic shopping experience.</p>
+
+    <p>At A-Z Store, we believe in <span class="highlight">quality, affordability, and trust</span>.  
+    Whether you're here for the latest gadgets or everyday needs, we’ve got you covered — from A to Z.</p>
+
+    <p>Thank you for choosing us as your shopping partner. We look forward to serving you!</p>
+
+    <div style="text-align: center;">
+      <a class="back-btn" href="index.html">⬅ Back to Home</a>
+    </div>
+  </div>
+</body>
+</html>
